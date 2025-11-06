@@ -1,0 +1,26 @@
+form button {
+  border-radius: 3px;
+  height: 45px;
+  background-color: #8a4baf;
+  border: 2px solid #8a4baf;
+  font-size: 1.2rem;
+  color: #fff;
+  transition: all 0.3s linear;
+}
+
+form button:hover {
+  background-color: #622387;
+  color: #fff;
+  border: 2px solid #622387;
+}
+
+form p a {
+  color: #622387;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.form-control:focus {
+  border: 2px solid #8a4baf79;
+  box-shadow: 0 0 1px 4px #8a4baf79;
+}

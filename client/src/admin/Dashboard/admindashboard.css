@@ -1,0 +1,21 @@
+.main-content{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+
+  .box{
+    margin-left: 20px;
+    background-color: #8a4baf;
+    transition: all 0.2s linear;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 5px;
+    color: #fff;
+    cursor: pointer;
+    &:hover{
+      background-color: #592e75;
+    }
+  }
+}

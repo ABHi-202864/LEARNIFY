@@ -1,0 +1,61 @@
+.users {
+  width: fit-content;
+  padding: 10px;
+  white-space: nowrap;
+  margin: 20px 30px;
+  border-radius: 10px;
+  min-height: 70vh;
+  border: 1px solid #999;
+  @media (max-width: 768px) {
+    width: 300px;
+    overflow-x: scroll;
+  }
+
+  input {
+    width: 300px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: all 0.2s linear;
+    outline: none;
+    &:focus {
+      border: 1px solid #8a4baf;
+      box-shadow: 0 0 1px 4px #8a4baf79;
+    }
+    @media (max-width: 768px) {
+      width: 200px;
+    }
+  }
+
+  button {
+    background-color: #8a4baf;
+    color: white;
+    border-radius: 5px;
+    padding: 5px;
+    outline: none;
+    transition: all 0.2s linear;
+    border: none;
+    &:hover {
+      background-color: #622387;
+      color: #fff;
+    }
+  }
+
+  button:hover {
+    color: white;
+  }
+}
+table {
+  border-radius: 10px;
+}
+
+table,
+tr,
+th,
+td,
+thead,
+tbody {
+  padding: 3px;
+  text-align: center;
+  border: 1px solid #333;
+}

@@ -1,0 +1,57 @@
+.sidebar {
+  height: 100%;
+  width: 300px;
+  left: 0;
+  color: #fff;
+  border-right: 1px solid #777;
+
+  @media (max-width: 768px) {
+    width: 50px;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      cursor: pointer;
+      padding: 10px;
+      transition: all 0.2s linear;
+      @media (max-width: 768px) {
+        padding: 6px;
+      }
+
+      &:hover {
+        background-color: #d4a6ff;
+      }
+
+      &:last-child:hover {
+        background-color: #ff7c7c;
+      }
+
+      a {
+        display: flex;
+        text-decoration: none;
+        padding: 10px;
+        color: #8a2be2;
+
+        span {
+          margin-left: 10px;
+
+          @media (max-width: 768px) {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+}
+
+li.active {
+ background-color: #d4a6ff;
+}
+
+.dashboard-admin {
+  display: flex;
+  min-height: 80vh;
+  margin-top: 20px;
+}

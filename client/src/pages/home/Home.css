@@ -1,0 +1,63 @@
+.home {
+  padding: 100px 0;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://www.shiftelearning.com/hubfs/3013.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: bottom;
+    filter: opacity(0.6);
+    z-index: 0;
+  }
+
+  .home-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 40px auto;
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #222;
+
+      @media (max-width: 768px) {
+        font-size: 28px;
+      }
+    }
+
+    p {
+      font-size: 18px;
+      color: #333;
+      margin-bottom: 40px;
+
+      @media (max-width: 16px) {
+        font-size: 16px;
+      }
+    }
+
+    button {
+      border-radius: 3px;
+      height: 45px;
+      background-color: #8a4baf;
+      border: 2px solid #8a4baf;
+      font-size: 1.2rem;
+      color: #fff;
+      transition: all 0.3s linear;
+      &:hover {
+        background-color: #622387;
+        border: 2px solid #622387;
+      }
+    }
+  }
+}

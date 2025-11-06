@@ -42,7 +42,7 @@ function App() {
             <Route path="/login" element={isAuth ? <Home /> : <Login />} />
             <Route path="/verify" element={isAuth ? <Home /> : <Verify />} />
             <Route path="/forgot" element={isAuth ? <Home /> : <ForgotPassword />} />
-              <Route path="/reset-password/:token" element={isAuth ? <Home /> : <ResetPassword />} />
+            <Route path="/reset-password/:token" element={isAuth ? <Home /> : <ResetPassword />} />
             <Route
               path="/account"
               element={isAuth ? <Account user={user} /> : <Login />}
